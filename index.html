@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body {
+  background: linear-gradient(to right, #1e0033, #3d0066);
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 100px;
+}
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 25px;
+  border: none;
+  margin: 20px;
+  cursor: pointer;
+}
+.yes {
+  background: green;
+  color: white;
+}
+.no {
+  background: red;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<h1>Do you like me? 💜</h1>
+<p>Be honest with me...</p>
+
+<button class="yes" onclick="love()">Yes 💕</button>
+<button class="no" onclick="nope()">No 😢</button>
+
+<script>
+function love() {
+  document.body.innerHTML = "<h1>I knew it! ❤️🥰</h1><p>Will you be mine forever? 💍</p>";
+}
+function nope() {
+  alert("Are you sure? 😏 Try again!");
+}
+</script>
+
+</body>
+</html>
